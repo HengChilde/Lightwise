@@ -3,8 +3,8 @@
   "appId": "com.lightwise.desktop",
   "platform": "darwin",
   "arch": "arm64",
-  "version": "0.1.5",
-  "downloadUrl": "https://github.com/HengChilde/Lightwise/releases/download/v0.1.5/Lightwise-0.1.5-arm64.dmg",
-  "sha256": "358cc05798f5e221c806afaad418c625ade4ab961280b5cd9898d578e9b7eb26",
-  "bytes": 155170687
+  "version": "0.1.6",
+  "downloadUrl": "https://github.com/HengChilde/Lightwise/releases/download/v0.1.6/Lightwise-0.1.6-arm64.dmg",
+  "sha256": "c2348884e20c8f958ec365421c40f67bea9b7374425d4f43f519ab35ac2bfcd6",
+  "bytes": 155191692
 }
