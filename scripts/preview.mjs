@@ -22,6 +22,8 @@ const mime = {
   '.webp': 'image/webp',
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
 };
 // 只绑定本机，唯一下载入口只提供启动时明确指定的 DMG，不暴露任意磁盘路径。
 const server = createServer(async (request, response) => {

@@ -3,21 +3,147 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Lightwise 的版本更新记录：新增功能、体验优化与问题修复。" />
-    <title>更新记录 — Lightwise 光的智慧</title>
+    <meta
+      name="description"
+      content="Lightwise 光的智慧（Mac 摄影复盘与照片选片软件）完整版本更新记录：包含尼康 RAW 支持、HEIC 兼容、取消标记、存储卡加载优化及首发功能说明。"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#111311" />
+    <title>更新记录 — Lightwise 光的智慧（Mac 摄影复盘与选片软件）</title>
+    <link rel="canonical" href="https://lightwise.1000idea.com/changelog.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://lightwise.1000idea.com/changelog.html" />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://lightwise.1000idea.com/changelog.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lightwise 光的智慧" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://lightwise.1000idea.com/changelog.html" />
+    <meta property="og:title" content="更新记录 — Lightwise 光的智慧" />
+    <meta
+      property="og:description"
+      content="查看 Lightwise 每个正式版本的新增功能、体验优化与问题修复记录。"
+    />
+    <meta property="og:image" content="https://lightwise.1000idea.com/assets/workspace-demo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="更新记录 — Lightwise 光的智慧" />
+    <meta
+      name="twitter:description"
+      content="查看 Lightwise 每个正式版本的新增功能、体验优化与问题修复记录。"
+    />
+    <meta name="twitter:image" content="https://lightwise.1000idea.com/assets/workspace-demo.jpg" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./style.css" />
     <script type="module" src="./changelog-page.js"></script>
+    <!-- 结构化数据：网页与面包屑导航 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://lightwise.1000idea.com/changelog.html#webpage",
+            "url": "https://lightwise.1000idea.com/changelog.html",
+            "name": "更新记录 — Lightwise 光的智慧",
+            "inLanguage": "zh-CN",
+            "isPartOf": {
+              "@id": "https://lightwise.1000idea.com/#website"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Lightwise 官网",
+                "item": "https://lightwise.1000idea.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "更新记录",
+                "item": "https://lightwise.1000idea.com/changelog.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <main class="history-page">
-      <a class="history-home" href="./index.html">← 返回 Lightwise 官网</a>
+      <a class="history-home" href="./">← 返回 Lightwise 官网</a>
       <p class="eyebrow">每一次进步，都记在这里</p>
       <h1>更新记录</h1>
-      <div id="release-notes" aria-live="polite"><p>正在加载更新说明…</p></div>
-      <noscript
-        ><p>请启用 JavaScript 查看版本记录，或前往项目 GitHub 仓库阅读 CHANGELOG.md。</p></noscript
-      >
+      <!-- 静态兜底内容与 CHANGELOG.md 保持同步，确保搜索引擎无需执行 JS 即可索引；页面加载后会由 changelog-page.js 自动拉取最新 Markdown 刷新。 -->
+      <div id="release-notes" aria-live="polite">
+        <section>
+          <h2>v0.1.6 · 2026-11-29</h2>
+          <ul>
+            <li>支持相机 RAW 格式的读取和查看（当前支持尼康相机）；</li>
+            <li>对于 RAW 格式的照片，支持内嵌快速预览图和 RAW 原图切换查看。</li>
+          </ul>
+          <p>
+            Lightwise 光的智慧，把摄影复盘、照片对比和选片整理放在同一个工作区，让回看照片更有收获。
+          </p>
+        </section>
+        <section>
+          <h2>v0.1.5 · 2026-11-06</h2>
+          <ul>
+            <li>针对误选中的照片，增加了“取消标记”能力；</li>
+            <li>优化了对于储存卡内照片的读取和加载性能。</li>
+          </ul>
+          <p>
+            Lightwise 光的智慧，把摄影复盘、照片对比和选片整理放在同一个工作区，让回看照片更有收获。
+          </p>
+        </section>
+        <section>
+          <h2>v0.1.4 · 2026-10-21</h2>
+          <ul>
+            <li>增加了对于 Apple HEIC 格式的支持；</li>
+            <li>优化了快捷键的使用和交互操作；</li>
+            <li>修复了部分机型下对于图片文件夹写入权限识别有误的问题。</li>
+          </ul>
+          <p>
+            特别鸣谢：本次更新感谢 Lightwise 用户 Rayi 的故障反馈和产品建议，期待我们一起让
+            Lightwise 变得更好。
+          </p>
+        </section>
+        <section>
+          <h2>v0.1.0 · 2026-10-18</h2>
+          <p>
+            Lightwise 首次发布。把摄影复盘、照片对比和选片整理放在同一个工作区，让回看照片更有收获。
+          </p>
+          <h3>摄影复盘</h3>
+          <ul>
+            <li>查看照片的光圈、快门、ISO 和焦距，切换照片时同步显示拍摄参数。</li>
+            <li>通过本地规则解读理解参数之间的取舍，在符合条件时查看相同光照下的曝光组合换算。</li>
+          </ul>
+          <h3>照片浏览与对比</h3>
+          <ul>
+            <li>支持单图浏览、双图对比和最多六张照片的宫格对比。</li>
+            <li>支持缩放、拖动、同步查看细节和构图网格；左右面板可折叠，按需要留出看图空间。</li>
+          </ul>
+          <h3>选片与整理</h3>
+          <ul>
+            <li>使用快捷键标记已选与淘汰，按设置自动复制或剪切到对应文件夹。</li>
+            <li>支持修改标记、查看整理进度和重试失败任务，选片记录保存在本机。</li>
+            <li>支持设置默认整理方式与目标目录，减少重复操作。</li>
+          </ul>
+          <h3>使用提示</h3>
+          <ul>
+            <li>
+              首版支持 Apple Silicon（M 系列芯片）的 Mac，照片格式为 JPG / JPEG，界面为简体中文。
+            </li>
+            <li>核心浏览、选片与参数解读可离线使用，无需账号，不上传照片供分析。</li>
+            <li>参数解读依据照片 EXIF 信息生成，不包含 AI 看图、场景识别或成片评分。</li>
+            <li>打开 DMG 后，将 Lightwise 拖入“应用程序”即可安装。</li>
+          </ul>
+        </section>
+      </div>
     </main>
   </body>
 </html>

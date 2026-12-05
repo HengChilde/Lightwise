@@ -24,6 +24,8 @@ async function showHistory() {
       container.append(section);
     }
   } catch {
+    // 若页面已有预渲染的版本记录，网络异常时保留现有内容，避免退化为空白提示。
+    if (container.querySelector('section')) return;
     const message = document.createElement('p');
     message.textContent = '暂时无法加载更新记录，请联网后刷新页面重试。';
     container.replaceChildren(message);

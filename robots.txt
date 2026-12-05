@@ -1,0 +1,6 @@
+# Lightwise 官网爬虫规则
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://lightwise.1000idea.com/sitemap.xml

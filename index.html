@@ -5,17 +5,161 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Lightwise，将摄影复盘与照片选片放在同一个工作区。回看拍摄参数，对比、标记并自动整理照片。支持 Apple M 系列芯片。"
+      content="Lightwise（光的智慧）是专为 Apple Silicon Mac 打造的本地摄影复盘与照片选片软件。同屏查看照片与光圈、快门、ISO、焦距 EXIF 参数及规则解读，支持双图与六图宫格对比、快捷键自动分类整理，兼容 JPG、HEIC、PNG 及尼康 RAW，离线可用、无需账号。"
     />
+    <meta
+      name="keywords"
+      content="Lightwise, 光的智慧, Mac选片软件, 照片选片工具, 摄影复盘, 照片对比软件, EXIF参数查看, 本地照片整理, 尼康RAW查看, macOS摄影工具"
+    />
+    <meta name="author" content="Lightwise" />
+    <meta name="application-name" content="Lightwise 光的智慧" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#111311" />
-    <title>Lightwise 光的智慧 — 摄影复盘与照片选片</title>
+    <title>Lightwise 光的智慧 — Mac 摄影复盘与照片选片整理软件</title>
+    <link rel="canonical" href="https://lightwise.1000idea.com/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://lightwise.1000idea.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://lightwise.1000idea.com/" />
+    <!-- 社交平台与搜索卡片预览信息 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lightwise 光的智慧" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://lightwise.1000idea.com/" />
+    <meta property="og:title" content="Lightwise 光的智慧 — Mac 摄影复盘与照片选片整理软件" />
+    <meta
+      property="og:description"
+      content="把摄影复盘、照片对比和选片整理放在同一个 Mac 工作区。同屏回看 EXIF 参数与本地规则解读，支持双图与六图宫格同步对比、快捷键自动整理，离线可用。"
+    />
+    <meta property="og:image" content="https://lightwise.1000idea.com/assets/workspace-demo.jpg" />
+    <meta property="og:image:width" content="1146" />
+    <meta property="og:image:height" content="700" />
+    <meta
+      property="og:image:alt"
+      content="Lightwise 摄影复盘与选片工作区：照片成片与光圈、快门、ISO、焦距参数同屏展示"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lightwise 光的智慧 — Mac 摄影复盘与照片选片整理软件" />
+    <meta
+      name="twitter:description"
+      content="专为 Apple Silicon Mac 打造的本地摄影复盘与照片选片工具：EXIF 参数同屏解读、双图与六图宫格对比、快捷键自动分类整理。"
+    />
+    <meta name="twitter:image" content="https://lightwise.1000idea.com/assets/workspace-demo.jpg" />
+    <meta name="twitter:image:alt" content="Lightwise 摄影复盘与选片工作区界面预览" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./assets/workspace-demo.jpg" fetchpriority="high" />
     <link rel="stylesheet" href="./style.css" />
     <script type="module" src="./main.js"></script>
+    <!-- 结构化数据：帮助搜索引擎识别软件属性、下载地址与常见问题 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://lightwise.1000idea.com/#website",
+            "name": "Lightwise 光的智慧",
+            "alternateName": ["Lightwise", "光的智慧"],
+            "url": "https://lightwise.1000idea.com/",
+            "inLanguage": "zh-CN"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://lightwise.1000idea.com/#organization",
+            "name": "Lightwise",
+            "url": "https://lightwise.1000idea.com/",
+            "logo": "https://lightwise.1000idea.com/assets/favicon.svg",
+            "email": "mailto:hh@1000idea.com",
+            "sameAs": ["https://github.com/HengChilde/Lightwise"]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://lightwise.1000idea.com/#software",
+            "name": "Lightwise 光的智慧",
+            "alternateName": ["Lightwise", "光的智慧"],
+            "applicationCategory": "PhotographyApplication",
+            "applicationSubCategory": "Photo Culling and EXIF Review",
+            "operatingSystem": "macOS (Apple Silicon)",
+            "softwareVersion": "0.1.6",
+            "inLanguage": "zh-CN",
+            "url": "https://lightwise.1000idea.com/",
+            "downloadUrl": "https://github.com/HengChilde/Lightwise/releases/download/v0.1.6/Lightwise-0.1.6-arm64.dmg",
+            "releaseNotes": "https://lightwise.1000idea.com/changelog.html",
+            "description": "专为 Apple Silicon Mac 打造的本地摄影复盘与照片选片整理工具。同屏查看照片与光圈、快门、ISO、焦距 EXIF 参数及本地规则解读，支持双图与六图宫格同步对比、快捷键自动分类整理，兼容常见静态照片与尼康 RAW。",
+            "screenshot": [
+              "https://lightwise.1000idea.com/assets/workspace-demo.jpg",
+              "https://lightwise.1000idea.com/assets/selection-demo.jpg",
+              "https://lightwise.1000idea.com/assets/comparison-demo.jpg",
+              "https://lightwise.1000idea.com/assets/organize-demo.jpg"
+            ],
+            "featureList": [
+              "同屏查看照片与光圈、快门、ISO、焦距 EXIF 参数",
+              "本地规则解读参数取舍并提供同光照曝光组合换算",
+              "支持单图浏览、双图对比与最多六张宫格同步缩放对比",
+              "支持 Z/X 快捷键标记已选或淘汰并按设置自动复制或剪切整理",
+              "兼容 JPEG、HEIC/HEIF、PNG、WebP、AVIF、单页 TIFF 及尼康 RAW（NEF）预览与原图切换",
+              "纯本地离线运行，无需注册账号，不上传照片"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "CNY"
+            },
+            "publisher": {
+              "@id": "https://lightwise.1000idea.com/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://lightwise.1000idea.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Lightwise 支持哪些 Mac 设备和照片格式？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "当前支持 Apple Silicon（M 系列芯片）的 Mac，软件界面为简体中文。照片格式兼容 JPEG、HEIC/HEIF、PNG、WebP、AVIF、单页 TIFF，以及尼康相机 RAW（支持内嵌快速预览图与 RAW 原图切换查看）；暂不支持 Intel Mac 与 Windows。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "使用 Lightwise 需要联网或注册账号吗？照片会上传到云端吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不需要。Lightwise 的照片浏览、对比选片、EXIF 参数解读和文件夹整理全部在本机离线完成，无需注册账号，不会上传照片或拍摄数据。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "摄影复盘与参数解读是如何工作的？包含 AI 看图评分吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lightwise 会读取照片中的 EXIF 拍摄信息，将光圈、快门、ISO、焦距与成片同屏展示，并通过本地规则引擎给出参数取舍线索与同光照曝光组合换算。当前不包含 AI 看图、场景识别或自动成片评分，审美判断完全交由拍摄者自己完成。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "多图对比选片和自动文件整理怎样配合使用？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "你可以在单图、双图或最多六张宫格模式间切换，开启同步缩放与拖动来检查构图与细节。选片时按 Z 标记已选、按 X 标记淘汰，也可随时修改或取消标记；设定好目标目录后，应用会按你的偏好自动复制或剪切到对应文件夹。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "如何安装和更新 Lightwise？更新后会丢失选片记录吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "下载 DMG 安装包后，将 Lightwise 拖入“应用程序”文件夹即可使用。更新版本时，请先正常退出旧版应用再覆盖替换，本机保存的选片记录与设置会完整保留。你可以在站内查看全部版本更新记录。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <header class="site-header wrap">
-      <a href="#" class="brand" aria-label="Lightwise 首页"
+      <a href="./" class="brand" aria-label="Lightwise 首页"
         ><svg class="sun" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <circle cx="16" cy="16" r="6" />
           <path
@@ -191,6 +335,7 @@
             width="496"
             height="612"
             loading="lazy"
+            decoding="async"
           />
           <figcaption>照片与参数放在一起，复盘自然发生。</figcaption>
         </figure>
@@ -207,6 +352,7 @@
             width="1146"
             height="700"
             loading="lazy"
+            decoding="async"
           />
           <figcaption>宫格对比，几张一起看。</figcaption>
         </figure>
@@ -254,6 +400,71 @@
             ><span>少一点来回拖拽，多一点时间拍照。</span></span
           >
         </button>
+      </section>
+      <section class="faq wrap" id="faq" aria-labelledby="faq-heading">
+        <div class="faq-header">
+          <p class="eyebrow">常见问题</p>
+          <h2 id="faq-heading">关于 Lightwise，你可能想先了解。</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <h3>Lightwise 支持哪些 Mac 设备和照片格式？</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              当前支持 Apple Silicon（M 系列芯片）的 Mac，软件界面为简体中文。照片格式兼容
+              JPEG、HEIC/HEIF、PNG、WebP、AVIF、单页 TIFF，以及尼康相机 RAW（支持内嵌快速预览图与
+              RAW 原图切换查看）；暂不支持 Intel Mac 与 Windows。
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <h3>使用 Lightwise 需要联网或注册账号吗？照片会上传到云端吗？</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              不需要。Lightwise 的照片浏览、对比选片、EXIF
+              参数解读和文件夹整理全部在本机离线完成，无需注册账号，不会上传照片或拍摄数据。
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <h3>摄影复盘与参数解读是如何工作的？包含 AI 看图评分吗？</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Lightwise 会读取照片中的 EXIF
+              拍摄信息，将光圈、快门、ISO、焦距与成片同屏展示，并通过本地规则引擎给出参数取舍线索与同光照曝光组合换算。当前不包含
+              AI 看图、场景识别或自动成片评分，审美判断完全交由拍摄者自己完成。
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <h3>多图对比选片和自动文件整理怎样配合使用？</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              你可以在单图、双图或最多六张宫格模式间切换，开启同步缩放与拖动来检查构图与细节。选片时按
+              <code>Z</code> 标记已选、按 <code>X</code>
+              标记淘汰，也可随时修改或取消标记；设定好目标目录后，应用会按你的偏好自动复制或剪切到对应文件夹。
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <h3>如何安装和更新 Lightwise？更新后会丢失选片记录吗？</h3>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              下载 DMG 安装包后，将 Lightwise
+              拖入“应用程序”文件夹即可使用。更新版本时，请先正常退出旧版应用再覆盖替换，本机保存的选片记录与设置会完整保留。你可以在站内<a
+                class="inline-link"
+                href="./changelog.html"
+                >查看全部版本更新记录</a
+              >。
+            </p>
+          </details>
+        </div>
       </section>
       <section class="closing wrap">
         <div>
@@ -307,7 +518,7 @@
         <li>打开 Lightwise，选择照片文件夹，开始选片。</li>
       </ol>
       <p>
-        目前支持 Apple M 系列芯片的 Mac，以及 JPEG、HEIC 等常见静态照片格式。
+        目前支持 Apple M 系列芯片的 Mac，以及 JPEG、HEIC、PNG 等常见静态照片和尼康 RAW 格式。
         更新时请先正常退出旧版，再替换应用；选片记录会保留。
       </p>
       <p>

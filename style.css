@@ -491,6 +491,106 @@ h1 {
   width: 18px;
   height: 18px;
 }
+/* 常见问题区域：保持全站极简暗黑基调，同时让核心兼容与功能问答可折叠浏览与索引。 */
+.faq {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 64px;
+  align-items: start;
+  padding-top: 68px;
+  margin-top: 72px;
+  border-top: 1px solid var(--line);
+}
+.faq-header h2 {
+  font-size: 32px;
+  line-height: 1.45;
+  font-weight: 400;
+  letter-spacing: -0.8px;
+  margin: 0;
+}
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+.faq-item h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--fg);
+}
+.faq-item:hover h3,
+.faq-item[open] h3 {
+  color: var(--accent);
+}
+.faq-icon {
+  position: relative;
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+}
+.faq-icon::before,
+.faq-icon::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto 0;
+  height: 1.4px;
+  background: var(--muted);
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+.faq-icon::after {
+  transform: rotate(90deg);
+}
+.faq-item[open] .faq-icon::before,
+.faq-item[open] .faq-icon::after {
+  background: var(--accent);
+}
+.faq-item[open] .faq-icon::after {
+  transform: rotate(0deg);
+}
+.faq-item p {
+  margin: 0 0 22px;
+  font-size: 13px;
+  line-height: 1.95;
+  color: #a6b09b;
+}
+.faq-item code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: #1a1e18;
+  color: var(--fg);
+}
+.inline-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.inline-link:hover {
+  color: #eef8da;
+}
 .closing {
   display: flex;
   align-items: center;
@@ -701,6 +801,15 @@ dialog .eyebrow {
   .closing h2 {
     font-size: 29px;
   }
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 48px;
+    margin-top: 52px;
+  }
+  .faq-header h2 {
+    font-size: 28px;
+  }
   .site-footer {
     align-items: flex-start;
   }
@@ -871,6 +980,24 @@ dialog .eyebrow {
     display: block;
     margin-top: 25px;
     padding-block: 36px;
+  }
+  .faq {
+    gap: 24px;
+    padding-top: 36px;
+    margin-top: 32px;
+  }
+  .faq-header h2 {
+    font-size: 26px;
+  }
+  .faq-item summary {
+    padding: 18px 0;
+  }
+  .faq-item h3 {
+    font-size: 15px;
+  }
+  .faq-item p {
+    font-size: 12px;
+    margin-bottom: 18px;
   }
   .closing h2 {
     font-size: 29px;
