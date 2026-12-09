@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-111311?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="平台：macOS Apple Silicon" />
   <img src="https://img.shields.io/badge/界面-简体中文-d5e7b2?style=flat-square" alt="界面语言：简体中文" />
   <img src="https://img.shields.io/badge/格式-JPG%20%2F%20HEIC%20%2F%20PNG%20%2B-d5e7b2?style=flat-square" alt="照片格式：JPEG、HEIC、PNG 等静态照片" />
-  <img src="https://img.shields.io/badge/公开下载-v0.1.6-d5e7b2?style=flat-square" alt="公开下载：v0.1.6" />
+  <img src="https://img.shields.io/badge/公开下载-v0.1.7-d5e7b2?style=flat-square" alt="公开下载：v0.1.7" />
 </p>
 
 <p align="center">
@@ -75,16 +75,16 @@
 
 ## 获取 Lightwise
 
-**当前版本：Lightwise 0.1.6。** [下载 macOS Apple Silicon 安装包](https://github.com/HengChilde/Lightwise/releases/download/v0.1.6/Lightwise-0.1.6-arm64.dmg)，或前往 [Release 页面](https://github.com/HengChilde/Lightwise/releases/tag/v0.1.6)查看发布资料。
+**当前版本：Lightwise 0.1.7。** [下载 macOS Apple Silicon 安装包](https://github.com/HengChilde/Lightwise/releases/download/v0.1.7/Lightwise-0.1.7-arm64.dmg)，或前往 [Release 页面](https://github.com/HengChilde/Lightwise/releases/tag/v0.1.7)查看发布资料。
 
 首发功能与后续版本变化见[更新记录](./CHANGELOG.md)。
 
-| 项目           | 当前支持                                      |
-| -------------- | --------------------------------------------- |
-| 设备           | Apple Silicon（M 系列芯片）的 Mac             |
-| 照片           | JPEG、HEIC / HEIF、PNG、WebP、AVIF、单页 TIFF |
-| 软件界面       | 简体中文                                      |
-| 其他平台与格式 | 暂不支持 Intel Mac、Windows 和 RAW            |
+| 项目           | 当前支持                                                          |
+| -------------- | ----------------------------------------------------------------- |
+| 设备           | Apple Silicon（M 系列芯片）的 Mac                                 |
+| 照片           | JPEG、HEIC / HEIF、PNG、WebP、AVIF、单页 TIFF、尼康 NEF（含配对） |
+| 软件界面       | 简体中文                                                          |
+| 其他平台与格式 | 暂不支持 Intel Mac、Windows 及其他品牌 RAW                        |
 
 拿到安装包后，打开 DMG，将 Lightwise 拖入「应用程序」，再选择照片文件夹即可开始使用。首次标记时，确认整理方式和目标目录，然后继续选片。
 

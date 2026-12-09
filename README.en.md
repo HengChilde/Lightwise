@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-111311?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Platform: macOS Apple Silicon" />
   <img src="https://img.shields.io/badge/UI-Simplified%20Chinese-d5e7b2?style=flat-square" alt="Interface: Simplified Chinese" />
   <img src="https://img.shields.io/badge/Format-JPG%20%2F%20HEIC%20%2F%20PNG%20%2B-d5e7b2?style=flat-square" alt="Photo formats: JPEG, HEIC, PNG and more" />
-  <img src="https://img.shields.io/badge/Public%20download-v0.1.6-d5e7b2?style=flat-square" alt="Public download: v0.1.6" />
+  <img src="https://img.shields.io/badge/Public%20download-v0.1.7-d5e7b2?style=flat-square" alt="Public download: v0.1.7" />
 </p>
 
 <p align="center">
@@ -75,16 +75,16 @@ Press `Z` for a keeper or `X` for a reject. Once you set a destination and organ
 
 ## Get Lightwise
 
-**Current version: Lightwise 0.1.6.** [Download the macOS Apple Silicon installer](https://github.com/HengChilde/Lightwise/releases/download/v0.1.6/Lightwise-0.1.6-arm64.dmg), or visit the [release page](https://github.com/HengChilde/Lightwise/releases/tag/v0.1.6) for release details.
+**Current version: Lightwise 0.1.7.** [Download the macOS Apple Silicon installer](https://github.com/HengChilde/Lightwise/releases/download/v0.1.7/Lightwise-0.1.7-arm64.dmg), or visit the [release page](https://github.com/HengChilde/Lightwise/releases/tag/v0.1.7) for release details.
 
 See the [release notes](./CHANGELOG.md) for the first release and future updates (in Chinese).
 
-| Item                        | Current support                                      |
-| --------------------------- | ---------------------------------------------------- |
-| Hardware                    | Mac with Apple Silicon (M-series chips)              |
-| Photos                      | JPEG, HEIC / HEIF, PNG, WebP, AVIF, single-page TIFF |
-| App interface               | Simplified Chinese                                   |
-| Other platforms and formats | Intel Mac, Windows, and RAW are not supported        |
+| Item                        | Current support                                                                 |
+| --------------------------- | ------------------------------------------------------------------------------- |
+| Hardware                    | Mac with Apple Silicon (M-series chips)                                         |
+| Photos                      | JPEG, HEIC / HEIF, PNG, WebP, AVIF, single-page TIFF, Nikon NEF (with RAW+JPEG) |
+| App interface               | Simplified Chinese                                                              |
+| Other platforms and formats | Intel Mac, Windows, and other camera RAW formats are not supported yet          |
 
 When you have the installer, open the DMG, drag Lightwise into Applications, and choose a photo folder. Confirm your organizing method and destination when marking your first photo, then continue selecting.
 
